@@ -8,16 +8,24 @@ export function Skills() {
         <div className="section__header" data-reveal>
           <span className="section__index">02</span>
           <h2 id="skills-heading" className="section__title">
-            Skills
+            Skills &amp; Tools
           </h2>
         </div>
 
         <div className="skills__grid">
-          {skillGroups.map((group) => (
-            <article key={group.id} className="skill-card" data-reveal>
+          {skillGroups.map((group, index) => (
+            <article
+              key={group.id}
+              className={`skill-card ${group.featured ? "skill-card--featured" : ""}`}
+              style={{ "--reveal-delay": `${index * 65}ms` }}
+              data-reveal
+            >
               <div className="skill-card__top">
                 <span className="skill-card__icon" aria-hidden="true">
-                  <SkillGroupIcon groupId={group.id} className="icon icon--sm" />
+                  <SkillGroupIcon
+                    groupId={group.id}
+                    className={group.featured ? "icon" : "icon icon--sm"}
+                  />
                 </span>
                 <h3 className="skill-card__title">{group.title}</h3>
               </div>
@@ -29,6 +37,13 @@ export function Skills() {
                   </li>
                 ))}
               </ul>
+
+              {group.usedIn && (
+                <p className="skill-card__meta">
+                  <span className="skill-card__meta-label">Used in:</span>{" "}
+                  <span className="skill-card__meta-projects">{group.usedIn}</span>
+                </p>
+              )}
             </article>
           ))}
         </div>

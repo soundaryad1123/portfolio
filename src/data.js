@@ -35,29 +35,49 @@ export const navLinks = [
 
 export const skillGroups = [
   {
-    id: "languages",
-    title: "Languages",
-    items: ["Python", "TypeScript"],
-  },
-  {
     id: "ai-cv",
     title: "AI & Computer Vision",
-    items: ["Computer Vision", "YOLOv8", "OpenCV"],
-  },
-  {
-    id: "frontend",
-    title: "Frontend",
-    items: ["React", "Next.js", "Tailwind CSS"],
+    featured: true,
+    items: [
+      "YOLOv8",
+      "OpenCV",
+      "Object Detection",
+      "Object Tracking",
+      "Deep Learning",
+      "OCR (Tesseract)",
+    ],
+    usedIn: "AI Based Traffic Enforcement System",
   },
   {
     id: "backend",
     title: "Backend",
-    items: ["FastAPI", "Flask"],
+    items: [
+      "Python",
+      "FastAPI",
+      "Flask",
+      "REST APIs",
+      "JWT Authentication",
+      "SQLAlchemy",
+    ],
+    usedIn: "AI Based Traffic Enforcement System · AcadNexa",
+  },
+  {
+    id: "frontend",
+    title: "Frontend",
+    items: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    usedIn: "AcadNexa",
   },
   {
     id: "database",
-    title: "Database",
+    title: "Databases",
     items: ["PostgreSQL", "SQLite"],
+    usedIn: "AI Based Traffic Enforcement System · AcadNexa",
+  },
+  {
+    id: "tools",
+    title: "Tools",
+    items: ["Git", "GitHub", "Docker", "ReportLab"],
+    usedIn: "AI Based Traffic Enforcement System · AcadNexa",
   },
 ];
 
