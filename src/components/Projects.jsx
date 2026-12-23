@@ -13,11 +13,13 @@ export function Projects() {
         </div>
 
         <div className="projects__list">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <article key={project.id} className="project-card" data-reveal>
               <div className="project-card__banner">
                 <div className="project-card__banner-top">
-                  <span className="project-card__label">Featured Project</span>
+                  <span className="project-card__label">
+                    {`Project ${String(index + 1).padStart(2, "0")}`}
+                  </span>
                   {project.subtitle && (
                     <span className="project-card__subtitle">{project.subtitle}</span>
                   )}
@@ -36,6 +38,13 @@ export function Projects() {
 
               <div className="project-card__body">
                 <p className="project-card__description">{project.description}</p>
+
+                {project.result && (
+                  <div className="project-card__result">
+                    <span className="project-card__result-label">Result</span>
+                    <p className="project-card__result-text">{project.result}</p>
+                  </div>
+                )}
 
                 {project.features && project.features.length > 0 && (
                   <div className="project-card__section">
@@ -60,31 +69,33 @@ export function Projects() {
                     ))}
                   </div>
 
-                  <div className="project-card__actions">
-                    {project.github && (
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn btn--primary btn--sm"
-                      >
-                        <GitHubIcon className="icon icon--sm" />
-                        <span>GitHub</span>
-                        <ArrowUpRightIcon className="icon icon--xs" />
-                      </a>
-                    )}
-                    {project.liveDemo && (
-                      <a
-                        href={project.liveDemo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn btn--secondary btn--sm"
-                      >
-                        <span>Live Demo</span>
-                        <ArrowUpRightIcon className="icon icon--xs" />
-                      </a>
-                    )}
-                  </div>
+                  {(project.github || project.liveDemo) && (
+                    <div className="project-card__actions">
+                      {project.github && (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn btn--primary btn--sm"
+                        >
+                          <GitHubIcon className="icon icon--sm" />
+                          <span>GitHub</span>
+                          <ArrowUpRightIcon className="icon icon--xs" />
+                        </a>
+                      )}
+                      {project.liveDemo && (
+                        <a
+                          href={project.liveDemo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn btn--secondary btn--sm"
+                        >
+                          <span>Live Demo</span>
+                          <ArrowUpRightIcon className="icon icon--xs" />
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
               </div>
             </article>

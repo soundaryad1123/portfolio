@@ -179,6 +179,22 @@ export function SkillGroupIcon({ groupId, className = "icon" }) {
           <path d="m14.5 4-5 16" />
         </svg>
       );
+    case "ai-cv":
+      return (
+        <svg
+          className={className}
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+      );
     case "frontend":
       return (
         <svg

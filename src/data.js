@@ -8,7 +8,7 @@ export const profile = {
   heroSummary:
     "Pursuing a B.E. in Artificial Intelligence and Data Science (VTU), building role-based web applications with Python, FastAPI, React, and Next.js.",
   about:
-    "I'm an Artificial Intelligence and Data Science student at Navkis College of Engineering, Hassan, graduating in 2027. My project AcadNexa is a role-based campus management system.",
+    "I'm an Artificial Intelligence and Data Science student at Navkis College of Engineering, Hassan, graduating in 2027. My projects include an AI based traffic enforcement system and AcadNexa, a campus management system.",
   education: {
     degree: "B.E. in Artificial Intelligence and Data Science",
     institution: "Navkis College of Engineering, Hassan (VTU)",
@@ -40,6 +40,11 @@ export const skillGroups = [
     items: ["Python", "TypeScript"],
   },
   {
+    id: "ai-cv",
+    title: "AI & Computer Vision",
+    items: ["Computer Vision", "YOLOv8", "OpenCV"],
+  },
+  {
     id: "frontend",
     title: "Frontend",
     items: ["React", "Next.js", "Tailwind CSS"],
@@ -47,18 +52,45 @@ export const skillGroups = [
   {
     id: "backend",
     title: "Backend",
-    items: ["FastAPI"],
+    items: ["FastAPI", "Flask"],
   },
   {
     id: "database",
     title: "Database",
-    items: ["PostgreSQL"],
+    items: ["PostgreSQL", "SQLite"],
   },
 ];
 
 // Add new project objects to this array to display them in the Projects section.
-// Leave liveDemo as null to hide the Live Demo button.
+// Leave github / liveDemo as null to hide those buttons.
 export const projects = [
+  {
+    id: "ai-traffic-enforcement",
+    title: "AI Based Traffic Enforcement System",
+    subtitle: "Final-year team project (4 members)",
+    description:
+      "A system that analyses traffic video to detect and track vehicles, estimate speed, flag overspeeding, read number plates and generate PDF challans. When it detects an ambulance, it gives it signal priority by switching the light to green.",
+    result:
+      "License plate detection reached 99.81% precision and 100% recall on 110 test images (119 plates).",
+    features: [
+      "Detects and tracks vehicles from traffic video",
+      "Estimates vehicle speed and flags overspeeding",
+      "Reads number plates using Tesseract OCR",
+      "Generates PDF challans using ReportLab",
+      "Detects ambulances and gives signal priority by switching the light to green",
+    ],
+    techStack: [
+      "Python",
+      "Flask",
+      "OpenCV",
+      "YOLOv8",
+      "Tesseract OCR",
+      "SQLite",
+      "ReportLab",
+    ],
+    github: null,
+    liveDemo: null,
+  },
   {
     id: "acadnexa",
     title: "AcadNexa",
