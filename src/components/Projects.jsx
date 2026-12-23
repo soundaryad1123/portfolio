@@ -6,7 +6,7 @@ export function Projects() {
     <section id="projects" className="section" aria-labelledby="projects-heading">
       <div className="container">
         <div className="section__header" data-reveal>
-          <span className="section__index">03</span>
+          <span className="section__index">04</span>
           <h2 id="projects-heading" className="section__title">
             Projects
           </h2>

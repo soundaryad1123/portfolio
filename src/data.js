@@ -81,6 +81,48 @@ export const skillGroups = [
   },
 ];
 
+export const beyondCode = {
+  softSkills: [
+    {
+      id: "communication",
+      title: "Communication",
+      description: "Explaining ideas clearly to teammates and guides.",
+    },
+    {
+      id: "teamwork",
+      title: "Teamwork",
+      description: "Working in a four-member final-year project team.",
+    },
+    {
+      id: "problem-solving",
+      title: "Problem Solving",
+      description: "Breaking a problem into smaller, testable steps.",
+    },
+    {
+      id: "time-management",
+      title: "Time Management",
+      description: "Planning work around deadlines.",
+    },
+    {
+      id: "adaptability",
+      title: "Adaptability",
+      description: "Picking up new tools as a project needs them.",
+    },
+  ],
+  creativeInterests: [
+    {
+      id: "art",
+      title: "Art",
+      tone: "amber",
+    },
+    {
+      id: "craft",
+      title: "Craft",
+      tone: "coral",
+    },
+  ],
+};
+
 // Add new project objects to this array to display them in the Projects section.
 // Leave github / liveDemo as null to hide those buttons.
 export const projects = [

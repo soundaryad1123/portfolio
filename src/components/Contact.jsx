@@ -49,7 +49,7 @@ export function Contact() {
     <section id="contact" className="section section--tinted" aria-labelledby="contact-heading">
       <div className="container">
         <div className="section__header" data-reveal>
-          <span className="section__index">04</span>
+          <span className="section__index">05</span>
           <h2 id="contact-heading" className="section__title">
             Contact
           </h2>

@@ -1,4 +1,5 @@
 import { About } from "./components/About";
+import { BeyondCode } from "./components/BeyondCode";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { Hero } from "./components/Hero";
@@ -20,6 +21,7 @@ export function App() {
         <Hero />
         <About />
         <Skills />
+        <BeyondCode />
         <Projects />
         <Contact />
       </main>
